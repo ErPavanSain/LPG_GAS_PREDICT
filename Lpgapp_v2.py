@@ -11,7 +11,7 @@ st.set_page_config(
 
 # Load the trained model
 try:
-    model = joblib.load("model.pkl")
+    model = joblib.load("linear_model.pkl")
 except FileNotFoundError:
     st.error(
         "Model file not found. Upload your trained model as "
@@ -44,7 +44,7 @@ st.header("Enter LPG Cylinder Details")
 col1, col2 = st.columns(2)
 
 with col1:
-    cylinder_capacity = st.number_input(
+    cylinder_capacity_kg = st.number_input(
         "Cylinder Capacity (KG)",
         min_value=1.0,
         value=14.2,
@@ -104,7 +104,7 @@ if st.button("🔥 Predict Remaining Days", type="primary"):
         # Provide values under common training-column names.
         # The app then selects the exact columns and order used during model training.
         available_values = {
-            "cylinder_capacity_kg": cylinder_capacity,
+            "cylinder_capacity_kg": cylinder_capacity_kg,
             "cylinder_capacity": cylinder_capacity,
             "daily_consumption": daily_consumption,
             "daily_consumption_kg": daily_consumption,
