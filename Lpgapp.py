@@ -38,8 +38,8 @@ st.header("Enter LPG Cylinder Details")
 col1, col2 = st.columns(2)
 
 with col1:
-    cylinder_capacity = st.number_input(
-        "Cylinder Capacity (KG)",
+    cylinder_capacity_kg = st.number_input(
+        "cylinder_capacity_kg",
         min_value=1.0,
         value=14.2
     )
