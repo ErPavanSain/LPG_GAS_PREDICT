@@ -105,7 +105,7 @@ if st.button("🔥 Predict Remaining Days", type="primary"):
         # The app then selects the exact columns and order used during model training.
         available_values = {
             "cylinder_capacity_kg": cylinder_capacity_kg,
-            "cylinder_capacity": cylinder_capacity,
+            "cylinder_capacity": cylinder_capacity_kg,
             "daily_consumption": daily_consumption,
             "daily_consumption_kg": daily_consumption,
             "burners_used": burners_used,
