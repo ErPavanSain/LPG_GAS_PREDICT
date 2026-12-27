@@ -11,7 +11,7 @@ st.set_page_config(
 
 # Load the trained model
 try:
-    model = joblib.load("model.pkl")
+    model = joblib.load("linear_model.pkl")
 except FileNotFoundError:
     st.error(
         "Model file not found. Upload your trained model as "
