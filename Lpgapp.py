@@ -76,7 +76,12 @@ with col2:
         value=3,
         step=1
     )
-
+burners_used = st.number_input(
+    "Number of Burners Used",
+    min_value=1,
+    max_value=10,
+    value=2
+)
 st.divider()
 
 # Prediction
