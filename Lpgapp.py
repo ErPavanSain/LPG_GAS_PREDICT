@@ -83,7 +83,7 @@ st.divider()
 if st.button("🔥 Predict Remaining Days",
              type="primary"):
 
-    if gas_remaining > cylinder_capacity:
+    if gas_remaining > cylinder_capacity_kg:
         st.error("Remaining gas cannot exceed cylinder capacity.")
 
     elif daily_consumption <= 0:
@@ -128,6 +128,7 @@ if st.button("🔥 Predict Remaining Days",
             st.error(f"Prediction Error: {e}")
 
 st.divider()
+
 
 st.caption(
     "Developed with Python | Pandas | Scikit-learn | Streamlit"
