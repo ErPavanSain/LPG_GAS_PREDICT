@@ -51,12 +51,6 @@ with col1:
         step=0.1
     )
 
-    gas_remaining = st.number_input(
-        "Remaining Gas (KG)",
-        min_value=0.0,
-        value=5.0,
-        step=0.1
-    )
 
     daily_consumption = st.number_input(
         "Daily Gas Consumption (KG)",
